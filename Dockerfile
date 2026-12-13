@@ -43,7 +43,7 @@ RUN npm run build
 # =============================================================================
 # Stage 3: Aplicação PHP + nginx (imagem final)
 # =============================================================================
-FROM php:8.5-fpm-alpine AS app
+FROM php:8.5.13-fpm-alpine AS app
 
 # Dependências do sistema
 RUN apk add --no-cache \

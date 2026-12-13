@@ -29,7 +29,7 @@ Esta aplicacao foi desenvolvida para automatizar o calculo do DAS (Imposto Simpl
 
 ### Stack Tecnologica
 
-- **Backend**: Laravel 12 + PHP 8.5
+- **Backend**: Laravel 12 + PHP 8.5 (8.5.13+)
 - **Frontend**: Livewire 4 + Alpine.js + Tailwind CSS 4 (TALL Stack)
 - **Database**: SQLite
 - **Container**: Docker via Laravel Sail (PHP 8.5 + MySQL/SQLite)
