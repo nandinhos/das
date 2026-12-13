@@ -1,3 +1,9 @@
+---
+permalink: das/readme
+title: README
+type: note
+---
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="200" alt="Laravel Logo">
 </p>
@@ -23,10 +29,10 @@ Esta aplicacao foi desenvolvida para automatizar o calculo do DAS (Imposto Simpl
 
 ### Stack Tecnologica
 
-- **Backend**: Laravel 12 + PHP 8.4
+- **Backend**: Laravel 12 + PHP 8.5
 - **Frontend**: Livewire 4 + Alpine.js + Tailwind CSS 4 (TALL Stack)
 - **Database**: SQLite
-- **Container**: Docker via Laravel Sail (PHP 8.4 + MySQL/SQLite)
+- **Container**: Docker via Laravel Sail (PHP 8.5 + MySQL/SQLite)
 
 ## Arquitetura
 

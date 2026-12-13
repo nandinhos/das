@@ -43,7 +43,7 @@ RUN npm run build
 # =============================================================================
 # Stage 3: Aplicação PHP + nginx (imagem final)
 # =============================================================================
-FROM php:8.4.27-fpm-alpine AS app
+FROM php:8.5-fpm-alpine AS app
 
 # Dependências do sistema
 RUN apk add --no-cache \
@@ -69,8 +69,7 @@ RUN docker-php-ext-configure gd --with-freetype --with-jpeg \
         zip \
         gd \
         bcmath \
-        intl \
-        opcache
+        intl
 
 # Configuração OPcache para produção
 RUN { \
